@@ -207,7 +207,7 @@ const Hero = () => {
           <div className="absolute inset-[2px] bg-gradient-to-r from-black/90 via-[#0a0a0a]/90 to-black/90 rounded-full flex items-center justify-center gap-2 text-sm font-medium tracking-wide backdrop-blur-sm">
             <i className="bx bx-movie text-purple-400 text-lg animate-bounce drop-shadow-lg" />
             <span className="bg-gradient-to-r from-white to-purple-400 bg-clip-text text-transparent drop-shadow-sm">
-              Associate Creative Writer
+              Associate Director / Creative Writer
             </span>
           </div>
         </div>

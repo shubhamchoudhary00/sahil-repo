@@ -1,6 +1,5 @@
 import { useState } from "react";
-import Project from "../component/Project";
-import { myProjects } from "../constants";
+
 import { motion, useMotionValue, useSpring } from "motion/react";
 
 const Projects = () => {
@@ -159,30 +158,8 @@ const Projects = () => {
           className="bg-gradient-to-r from-transparent via-purple-400/30 to-transparent h-[1px] w-full my-20 rounded-full"
         />
 
-        {/* Other Projects Section */}
-        <div className="mb-10">
-          <h3 className="text-2xl md:text-3xl font-bold text-white mb-8 flex items-center gap-3">
-            <span className="text-2xl">📂</span>
-            Other Notable Projects
-          </h3>
-        </div>
 
-        {/* Projects Grid */}
-        <div className="space-y-8">
-          {myProjects.map((project, index) => (
-            <div
-              key={project.id}
-              data-aos="fade-up"
-              data-aos-delay={index * 100}
-            >
-              <Project 
-                {...project} 
-                setPreview={setPreview}
-                index={index}
-              />
-            </div>
-          ))}
-        </div>
+    
 
         {/* Preview Image */}
         {preview && typeof preview === 'string' && !preview.endsWith('.mp4') && (
