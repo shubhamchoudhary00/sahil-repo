@@ -46,6 +46,20 @@ const Projects = () => {
       thumbnail: "🎥",
       description: "In-depth narrative and authentic storytelling",
     },
+    {
+      id: 5,
+      title: "Content for Thrd Store",
+      youtubeUrl: "https://youtube.com/shorts/7FbQlzENMgA?si=izdl6y09UNyTF1PH", // Replace with your YouTube embed URL
+      thumbnail: "⋆.📷˚",
+      description: "Scripted & Directed advertisement for Thrd Store",
+    },
+    {
+      id: 6,
+      title: "Ad for Thrd Store",
+      youtubeUrl: "https://youtube.com/shorts/_qJd2dTBJtI?si=Ex00DPqAOUMqfF-4", // Replace with your YouTube embed URL
+      thumbnail: "✎ᝰ.",
+      description: "Scripted & Directed advertisement for Thrd Store",
+    },
   ];
 
   // Helper function to get YouTube thumbnail from embed URL
